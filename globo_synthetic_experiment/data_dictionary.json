@@ -1,0 +1,14 @@
+{
+  "customer_master.csv": "1 row per customer; plan, tenure, revenue, margin",
+  "baseline_features.csv": "1 row per customer baseline; engagement and affinities",
+  "daily_churn_scores.csv": "1 row per customer per day; churn probability snapshots and decile",
+  "eligible_population.csv": "1 row per customer; experiment eligibility and reasons",
+  "experiment_assignments.csv": "1 row per experimental customer; frozen baseline and assigned arm",
+  "treatment_exposures.csv": "1 row per treated customer; delivery/open/click logs",
+  "other_campaigns.csv": "1 row per overlapping exposure; contamination dataset",
+  "experiment_outcomes.csv": "1 row per experimental customer; churn and economics",
+  "billing_events.csv": "minimal hard churn event table",
+  "customer_value.csv": "customer-level revenue and CLV proxy",
+  "overall_summary.csv": "sanity-check averages by arm",
+  "segment_summary_examples.csv": "sanity-check averages for example segments"
+}
